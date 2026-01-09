@@ -47,13 +47,7 @@ A partir de uma implementação preliminar, feita acompanhando a professora, imp
 - poetry
 - uvicorn
 
-## Swagger
-
-![alt text](image.png)
-
-
 ## Observações
-
   
   II - Em função da minha pouca experiência nas ferramentas e em python, fiz a implementação inicial seguindo a demonstração do professor. As melhorias implementei por minha conta a partir do aprendizado adquirido em módulos posteriores.
 
